@@ -1,5 +1,67 @@
-node_modules
-.wwebjs_cache
-.wwebjs_auth
-\\192.168.100.99\sistema\Avaliacao\
-\\192.168.100.99\sistema\Fotos\
+# =========================
+# Node.js / Express API
+# =========================
+
+# Dependências
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/*
+*.log
+log.txt
+debug.log
+error.log
+*.out
+*.err
+
+# Build / Output
+dist/
+build/
+coverage/
+.tmp/
+temp/
+.cache/
+
+# Banco de dados local
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Uploads e arquivos temporários
+uploads/
+public/uploads/
+storage/
+tmp/
+*.tmp
+
+# Docker
+docker-compose.override.yml
+.docker/
+.dockerignore
+
+# Sistema / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs / Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testes
+jest-html-
